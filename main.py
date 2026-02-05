@@ -1,4 +1,6 @@
 import json
-import opciones
+import menuPrincipal from opciones
 
 menu = menuPrincipal()
+
+print(menu)
