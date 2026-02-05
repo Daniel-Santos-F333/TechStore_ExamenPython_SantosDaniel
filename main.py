@@ -1,5 +1,4 @@
-import funciones
-import (funcionescargarDatos, menuPrincipal, pedirDatos) from funciones
+import json
+import opciones
 
-if __name__ == __main__ :
-    menuPrincipal()
+menu = menuPrincipal()
